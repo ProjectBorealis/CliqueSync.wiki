@@ -16,7 +16,7 @@
   * More information in [our gitconfig](https://github.com/ProjectBorealis/Base-Project/blob/main/.gitconfig) (`p4merge_pb`)
 * Support for precaching DDC, in some cases where large maps can crash the editor on some systems
 * Support for workspace clean script
-* Build system support, allows for easy command line access to generating project files, building C++ source, inspecting C++ source with ReSharper, and more. Can be used as a basis for [CI automation](https://github.com/ProjectBorealis/Base-Project/tree/main/.github/_workflows).
+* Build system support, allows for easy command line access to generating project files, building C++ source, inspecting C++ source with ReSharper, releasing a new binaries version and more. Can be used as a basis for [CI automation](https://github.com/ProjectBorealis/Base-Project/tree/main/.github/_workflows).
 * Support for uploading game builds to Discord Games (open to Steamworks, itch.io support being added)
 * Automatic management of read-only status for LFS lockable files, which can get out of sync in Unreal Editor if users use "Make Writable" for temporary changes
 * Automatic setup of [Git maintenance](https://git-scm.com/docs/git-maintenance), which includes background fetch and repo optimization
