@@ -23,7 +23,7 @@
 
 # Setup
 
-A full set up guide is coming soon!
+A full set up guide is coming soon! For now, you can look at the samples listed in [our usage section](https://github.com/ProjectBorealis/PBSync#usage) of the readme.
 
 # GUI
 
