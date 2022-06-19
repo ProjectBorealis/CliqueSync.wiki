@@ -1,0 +1,88 @@
+# User config
+
+## project
+
+### binaries
+
+**Default: on**
+
+* on: downloads binaries if current branch is `expected_branch_name`
+* off: never downloads binaries
+* force: always downloads binaries
+
+### launch
+
+**Default: editor**
+
+What program to launch after syncing.
+
+* editor: launches the Unreal Editor (if it is not open with the project already)
+* vs: launches the SLN after syncing
+* rider: launches the SLN in Rider IDE
+* debug (not functional): launches the Unreal Editor with VS debugger
+
+### bundle
+
+**Default: `uev_default_bundle`**
+
+The name of the engine bundle to download from cloud storage. If the bundle name contains "engine", game packaging support is required, while other bundles can be editor only.
+
+### autosync
+
+**Default: true**
+
+If the project repo should be synced even when the current branch is not `expected_branch_name`. Note: this is forced on if `project.binaries` is set to `force`.
+
+### version
+
+**Default: latest**
+
+If latest, download binaries for the project version in `DefaultGame.ini`. Otherwise, download binaries for the specified release tag.
+
+## ue4v-user
+
+### clean
+
+**Default: true**
+
+Clean old engine installations after installing a new engine.
+
+### download-dir
+
+**Default: none**
+
+The path to download and install the engine to. If not set, will ask to set upon engine download. If set to the location of a Git repo, PBSync will manage the engine as "source" mode, as treat the Git repo as the location of the UnrealEngine source repo.
+
+### symbols
+
+**Default: none**
+
+Whether to download engine symbols. If not set, will ask to set upon engine download.
+
+## paths
+
+### git
+
+**Default: git**
+
+The path to the `git` command
+
+### git-lfs
+
+**Default: git-lfs**
+
+The path to the `git-lfs` command
+
+## dispatch
+
+### app_id
+
+**Default: none**
+
+The Discord app ID to publish to
+
+### x_bid
+
+**Default: none**
+
+The Discord app branch ID to publish, keyed by the argument of `--publish`. Default key is `internal_bid`.
