@@ -8,6 +8,7 @@
 
 * on: downloads binaries if current branch is `expected_branch_name`
 * off: never downloads binaries
+* build: like off, but also generates SLN and builds binaries every sync
 * force: always downloads binaries
 
 ### launch
@@ -47,11 +48,17 @@ If latest, download binaries for the project version in `DefaultGame.ini`. Other
 
 Clean old engine installations after installing a new engine.
 
-### download-dir
+### download_dir
 
 **Default: none**
 
 The path to download and install the engine to. If not set, will ask to set upon engine download. If set to the location of a Git repo, PBSync will manage the engine as "source" mode, as treat the Git repo as the location of the UnrealEngine source repo.
+
+### source_dir
+
+**Default: none**
+
+The path to use as an engine source directory. This directory will be used as the `download_dir` in all cases except when explicitly using the `--build source` command, which will use the `download_dir` engine for editor binaries distribution.
 
 ### symbols
 
