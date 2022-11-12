@@ -22,6 +22,10 @@ What program to launch after syncing.
 * rider: launches the SLN in Rider IDE
 * debug (not functional): launches the Unreal Editor with VS debugger
 
+### editor_args
+
+If set, and launch is set to `editor`, then launch the Unreal Editor with the specified arguments, space separated.
+
 ### bundle
 
 **Default: `uev_default_bundle`**
