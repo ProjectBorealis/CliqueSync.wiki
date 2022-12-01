@@ -7,9 +7,9 @@
 * Automatic trivial Git repo error resolution
 * Diagnostic tools for tech support in the case of rare Git repository errors
 * Custom Unreal Engine build support, through [ueversionator](https://github.com/ProjectBorealis/ueversionator)
-* Extended ueversionator downloads for Google Cloud Storage, through fast, chunked, parallel gsutil downloads
-  * We are open to other download libraries for other cloud storage platforms. ueversionator provides basic support for any HTTP URL download
-  * gsutil downloads have an optional remote sync step which can be used for patching engine versions
+* Extended ueversionator downloads through longtail, providing fast, chunked and incremental patching downloads of a custom Unreal Engine fork
+  * ueversionator provides basic support for any HTTP URL download
+  * Also supports Git source repo engines, side by side with installed versions for programmers
 * Automatic UE4 prerequisites install, file association setup (UnrealVersionSelector) after a custom engine update (and for programmers, automatic project file generation)
 * Automatic editor setup of Git plugin, including LFS lock username
 * Automatic editor setup of Project Borealis `p4merge` integration, for improved visual diffing in Unreal Editor
@@ -23,7 +23,6 @@
   * Also unlocks files which have not been modified
 * Automatic setup of [Git maintenance](https://git-scm.com/docs/git-maintenance), which includes background fetch and repo optimization
 * [Cloud DDC](https://forums.unrealengine.com/t/work-from-home-cloud-ddc-experimental/142103) support, which syncs DDC packages and virtual textures from cloud storage
-* 
 
 # Setup
 
