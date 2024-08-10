@@ -21,6 +21,7 @@ What program to launch after syncing.
 * vs: launches the SLN after syncing
 * rider: launches the SLN in Rider IDE
 * debug (not functional): launches the Unreal Editor with VS debugger
+* none: don't launch anything
 
 ### editor_args
 
