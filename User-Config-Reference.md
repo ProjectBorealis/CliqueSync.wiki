@@ -1,4 +1,26 @@
-# User config
+This is a reference for the user configuration file, `.user-sync` by default in the root project directory, or `.ci-sync` for automated build machines.
+
+# Usage
+
+`.user-sync` is a user-specific file that each user can create and should be ignored by Git. Some of these options, like `download_dir` and `symbols`, are controlled by PBSync with a guided process when downloading a custom engine. A sample config file:
+
+```
+[ue4v-user]
+symbols = true
+download_dir = C:\ue
+source_dir = C:\src\ue
+
+[project]
+autosync = true
+binaries = off
+launch = none
+```
+
+`.ci-sync` is a global file that can define how options are defined in environment variables for CI. [See example](https://github.com/ProjectBorealis/PBCore/blob/main/.ue4v-user-ci).
+
+You can change the path of this file using `PBSync.xml` in the `project/userconfig` and `project/ciconfig` keys.
+
+# Entries
 
 ## project
 
