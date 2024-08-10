@@ -4,7 +4,7 @@ This is a reference for the user configuration file, `.user-sync` by default in 
 
 `.user-sync` is a user-specific file that each user can create and should be ignored by Git. Some of these options, like `download_dir` and `symbols`, are controlled by PBSync with a guided process when downloading a custom engine. A sample config file:
 
-```
+```ini
 [ue4v-user]
 symbols = true
 download_dir = C:\ue
