@@ -31,7 +31,3 @@ A full set up guide is coming soon! For now, you can look at the samples listed 
 # GUI
 
 A PBSync GUI is coming soon! This provides a robust alternative vs. UnrealGameSync.
-
-![GUI screenshot](https://cdn.discordapp.com/attachments/382276249680347156/880816125468876830/unknown.png)
-
-![Context menu](https://cdn.discordapp.com/attachments/452713751515234304/892131089672445972/unknown.png)
