@@ -1,3 +1,5 @@
+Sample: https://github.com/ProjectBorealis/PBCore/blob/main/PBSync.xml
+
 ## git/version
 Version string for git to enforce/download
 
