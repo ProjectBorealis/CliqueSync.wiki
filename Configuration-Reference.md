@@ -1,5 +1,7 @@
 Sample: https://github.com/ProjectBorealis/PBCore/blob/main/PBSync.xml
 
+Create a file named `CliqueSync.xml` in the same folder as `CliqueSync.exe`.
+
 ## git/version
 Version string for git to enforce/download
 
