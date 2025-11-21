@@ -79,7 +79,7 @@ Whether to package PDBs or not for distribution
 Defaults to false
 
 ## project/repo_folder
-What folder to search for tools in. If set to `default`, then this will be based upon your Git host. `.github` for GitHub, and `.gitlab` for GitLab.
+What folder to search for tools in. If set to `default`, then this will be based upon your Git host. `.github` for GitHub, and `.gitlab` for GitLab. `Tools` if not using Git.
 
 Defaults to "default"
 
@@ -125,12 +125,15 @@ What instructions to show regarding setting up Git
 Defaults to https://github.com/ProjectBorealis/PBCore/wiki/Prerequisites
 
 ## msg/support_channel
-A description of a location like a chat channel or support ticket URL users can get support when PBSync encounters an issue or users may need guidance resolving conflicts
+A description of a location like a chat channel or support ticket URL users can get support when CliqueSync encounters an issue or users may need guidance resolving conflicts
 
 Defaults to "your support contact"
 
 ## publish/publisher...
-A multinode of all the publishers you wish to use to distribute builds of your game. Valid options: dispatch, steamcmd, butler for Discord, Steam, and Itch, respectively.
+A multinode of all the publishers you wish to use to distribute builds of your game. Valid options:
+
+* `steamcmd` for Steam
+* `butler` for Itch
 
 Defaults to empty
 
