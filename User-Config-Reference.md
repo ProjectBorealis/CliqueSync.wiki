@@ -2,7 +2,7 @@ This is a reference for the user configuration file, `.user-sync` by default in 
 
 # Usage
 
-`.user-sync` is a user-specific file that each user can create and should be ignored by Git. Some of these options, like `download_dir` and `symbols`, are controlled by PBSync with a guided process when downloading a custom engine. A sample config file:
+`.user-sync` is a user-specific file that each user can create and should be ignored by Git. Some of these options, like `download_dir` and `symbols`, are controlled by CliqueSync with a guided process when downloading a custom engine. A sample config file:
 
 ```ini
 [uev-user]
@@ -18,7 +18,7 @@ launch = none
 
 `.ci-sync` is a global file that can define how options are defined in environment variables for CI. [See example](https://github.com/ProjectBorealis/PBCore/blob/main/.ue4v-user-ci).
 
-You can change the path of this file using `PBSync.xml` in the `project/userconfig` and `project/ciconfig` keys.
+You can change the path of this file using `CliqueSync.xml` in the `project/userconfig` and `project/ciconfig` keys.
 
 # Entries
 
@@ -67,7 +67,7 @@ If the project repo should be synced even when the current branch is not `expect
 
 If latest, download binaries for the project version in `DefaultGame.ini`. Otherwise, download binaries for the specified release tag.
 
-## ue4v-user
+## uev-user
 
 ### clean
 
@@ -79,7 +79,7 @@ Clean old engine installations after installing a new engine.
 
 **Default: none**
 
-The path to download and install the engine to. If not set, will ask to set upon engine download. If set to the location of a Git repo, PBSync will manage the engine as "source" mode, as treat the Git repo as the location of the UnrealEngine source repo.
+The path to download and install the engine to. If not set, will ask to set upon engine download. If set to the location of a Git repo, CliqueSync will manage the engine as "source" mode, as treat the Git repo as the location of the UnrealEngine source repo.
 
 ### source_dir
 
