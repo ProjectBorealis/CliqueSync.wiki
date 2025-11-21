@@ -66,13 +66,6 @@ The default engine bundle when running on a CI machine. This allows you to ship 
 
 Defaults to engine.
 
-## project/enginebaseversion
-The major engine version, like 5.7. Example full engine version: **5.7**-IB-20251127.
-
-Related: `versionator/engineprefix`
-
-Required
-
 ## project/uprojectname
 The file name of your project. Ex: ProjectBorealis.uproject. This can also be a folder path that contains project folders containing a .uproject file. In this case, the user will be prompted to select the project they wish to launch. If empty, it will search the current folder and use the first project found.
 
@@ -87,6 +80,52 @@ Defaults to false
 What folder to search for tools in. If set to `default`, then this will be based upon your Git host. `.github` for GitHub, and `.gitlab` for GitLab.
 
 Defaults to "default"
+
+## project/enginebaseversion
+The major engine version, like 5.7. Example full engine version: **5.7**-IB-20251127.
+
+Related: `versionator/engineprefix`
+
+Required for engine syncing features
+
+## versionator/engineprefix
+The prefix to add to your engine versions, we use IB. Example full engine version: 5.7-**IB**-20251127.
+
+Related: `project/enginebaseversion`
+
+Required for engine syncing features
+
+## versionator/enginetype
+The type of engine, either ue5 or ue4
+
+Defaults to ue5
+
+## versionator/cloud_storage
+
+If you use cloud storage for extra features. Configure your URL for your bucket in .ueversionator (documented separately)
+
+Can be one of the following values:
+
+* `gcs`: Google Cloud Storage
+* `s3`: AWS S3 compatible storage
+* empty: does not use cloud storage
+
+Defaults to empty
+
+## versionator/uses_longtail
+If you use advanced Longtail storage mechanism for engine build distribution
+
+Defaults to false
+
+## msg/git_instructions
+What instructions to show regarding setting up Git
+
+Defaults to https://github.com/ProjectBorealis/PBCore/wiki/Prerequisites
+
+## msg/support_channel
+A description of a location like a chat channel or support ticket URL users can get support when PBSync encounters an issue or users may need guidance resolving conflicts
+
+Defaults to "your support contact"
 
 ## publish/publisher...
 A multinode of all the publishers you wish to use to distribute builds of your game. Valid options: dispatch, steamcmd, butler for Discord, Steam, and Itch, respectively.
@@ -132,42 +171,3 @@ Required for steamcmd DRM usage
 Whether to use Valve's local DRM storage location instead of cloud. local DRM is slower but more reliable.
 
 Defaults to False
-
-## versionator/engineprefix
-The prefix to add to your engine versions, we use IB. Example full engine version: 5.7-**IB**-20251127.
-
-Related: `project/enginebaseversion`
-
-Defaults to empty
-
-## versionator/enginetype
-The type of engine, either ue5 or ue4
-
-Defaults to ue5
-
-## versionator/cloud_storage
-
-If you use cloud storage for extra features. Configure your URL for your bucket in .ueversionator (documented separately)
-
-Can be one of the following values:
-
-* `gcs`: Google Cloud Storage
-* `s3`: AWS S3 compatible storage
-* empty: does not use cloud storage
-
-Defaults to empty
-
-## versionator/uses_longtail
-If you use advanced Longtail storage mechanism for engine build distribution
-
-Defaults to false
-
-## msg/git_instructions
-What instructions to show regarding setting up Git
-
-Defaults to https://github.com/ProjectBorealis/PBCore/wiki/Prerequisites
-
-## msg/support_channel
-A description of a location like a chat channel or support ticket URL users can get support when PBSync encounters an issue or users may need guidance resolving conflicts
-
-Defaults to "your support contact"
