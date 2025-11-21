@@ -3,27 +3,27 @@ Sample: https://github.com/ProjectBorealis/PBCore/blob/main/PBSync.xml
 ## git/version
 Version string for git to enforce/download
 
-Required
+Optional, defaults to any installed version of Git
 
 ## git/lfsversion
 Version string for git-lfs to enforce/download
 
-Required
+Optional, defaults to any installed version of Git LFS
 
 ## git/gcmversion
 Version string for Git Credential Manager to enforce/download
 
-Required
+Optional, defaults to any installed version of Git Credential Manager
 
 ## git/expectedbranch
-Your stable/main branch used by artists, that you wish to do most automatic sync by default. [For us this is `promoted`](https://github.com/ProjectBorealis/PBCore/wiki/Branches).
+Your stable/main branches used by artists, that you wish to do most automatic sync by default. [For us, this is `promoted`](https://github.com/ProjectBorealis/PBCore/wiki/Branches).
 
 Defaults to main
 
 ## git/url
 The repository URL
 
-Required
+Required for Git-based syncing workflows. Optional for other source control.
 
 ## git/branches/branch...
 Multiple nodes in git/branches to designate all status branches. Like so:
@@ -42,17 +42,17 @@ Multiple nodes in git/branches to designate all status branches. Like so:
 Defaults to main
 
 ## log/file
-The path of PBSync's log.
+The path of CliqueSync's log.
 
-Defaults to pbsync_log.txt
+Defaults to cliquesync_log.txt
 
 ## project/userconfig
-The path of PBSync's user config
+The path of CliqueSync's user config
 
 Defaults to .user-sync
 
 ## project/ciconfig
-The path of PBSync's CI config
+The path of CliqueSync's CI config
 
 Defaults to .ci-sync
 
@@ -62,32 +62,34 @@ The default engine "bundle" for custom engine builds. A bundle is a packaging se
 Defaults to editor
 
 ## versionator/cibundle
-The default engine bundle when running on a CI machine. This allows you to ship an editor with UnrealGame support only to your build machines, to save space.
+The default engine bundle when running on a CI machine. This allows you to ship an editor with UnrealGame support only to your build machines, to save space for users which do not need build functionality.
 
 Defaults to engine.
 
 ## project/enginebaseversion
-The major engine version, like 5.4
+The major engine version, like 5.7. Example full engine version: **5.7**-IB-20251127.
+
+Related: `versionator/engineprefix`
 
 Required
 
 ## project/uprojectname
-The file name of your project. Ex: ProjectBorealis.uproject
+The file name of your project. Ex: ProjectBorealis.uproject. This can also be a folder path that contains project folders containing a .uproject file. In this case, the user will be prompted to select the project they wish to launch. If empty, it will search the current folder and use the first project found.
 
-Required
-
-## project/defaultgameinipath
-The path to your DefaultGame.ini
-
-Defaults to Config/DefaultGame.ini
+Defaults to empty
 
 ## project/packagepdbs
 Whether to package PDBs or not for distribution
 
-Defaults to true
+Defaults to false
+
+## project/repo_folder
+What folder to search for tools in. If set to `default`, then this will be based upon your Git host. `.github` for GitHub, and `.gitlab` for GitLab.
+
+Defaults to "default"
 
 ## publish/publisher...
-A multinode of all the publisher you wish to use to distribute builds of your game. Valid options: dispatch, steamcmd, butler for Discord, Steam and Itch respectfully.
+A multinode of all the publishers you wish to use to distribute builds of your game. Valid options: dispatch, steamcmd, butler for Discord, Steam, and Itch, respectively.
 
 Defaults to empty
 
@@ -132,20 +134,33 @@ Whether to use Valve's local DRM storage location instead of cloud. local DRM is
 Defaults to False
 
 ## versionator/engineprefix
-The prefix to add to your engine versions, we use PB
+The prefix to add to your engine versions, we use IB. Example full engine version: 5.7-**IB**-20251127.
+
+Related: `project/enginebaseversion`
 
 Defaults to empty
 
 ## versionator/enginetype
 The type of engine, either ue5 or ue4
 
-Required
+Defaults to ue5
 
-## versionator/uses_gcs
-If you use Google Cloud storage for extra features. Configure your URL for your bucket in .ueversionator (documented separately)
+## versionator/cloud_storage
+
+If you use cloud storage for extra features. Configure your URL for your bucket in .ueversionator (documented separately)
+
+Can be one of the following values:
+
+* `gcs`: Google Cloud Storage
+* `s3`: AWS S3 compatible storage
+* empty: does not use cloud storage
+
+Defaults to empty
 
 ## versionator/uses_longtail
 If you use advanced Longtail storage mechanism for engine build distribution
+
+Defaults to false
 
 ## msg/git_instructions
 What instructions to show regarding setting up Git
@@ -155,4 +170,4 @@ Defaults to https://github.com/ProjectBorealis/PBCore/wiki/Prerequisites
 ## msg/support_channel
 A description of a location like a chat channel or support ticket URL users can get support when PBSync encounters an issue or users may need guidance resolving conflicts
 
-Required
+Defaults to "your support contact"
