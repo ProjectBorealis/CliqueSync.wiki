@@ -25,8 +25,8 @@
 
 # Setup
 
-A complete setup guide is coming soon! For now, you can look at the samples listed in [our usage section](https://github.com/ProjectBorealis/PBSync#usage) of the readme.
+A complete setup guide is coming soon! For now, you can look at the samples listed in [our usage section](https://github.com/ProjectBorealis/CliqueSync#usage) of the readme.
 
 # GUI
 
-A PBSync GUI is coming soon! This provides a robust alternative vs. UnrealGameSync.
+A CliqueSync GUI is coming soon! This provides a robust alternative vs. UnrealGameSync.
