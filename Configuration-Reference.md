@@ -102,6 +102,11 @@ The type of engine, either ue5 or ue4
 
 Defaults to ue5
 
+## versionator/versionedbranch
+For source installs of the engine, if this is a versioned branch (like `5.8-PB`, or `5.8-UE5`), or part of a main stream (like `pb-main`, or `ue5-main`).
+
+Defaults to True
+
 ## versionator/cloud_storage
 
 If you use cloud storage for extra features. Configure your URL for your bucket in .ueversionator (documented separately)
